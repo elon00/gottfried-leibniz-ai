@@ -1,12 +1,6 @@
+-- Grounded in gottfried-leibniz-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=LEIBNIZ)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def gottfried_leibniz_aiInitialPrice : Nat := 100000
+def gottfried_leibniz_aiSlope : Nat := 10
+def gottfried_leibniz_aiDecimals : Nat := 9
 end LeanVerify
